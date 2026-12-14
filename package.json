@@ -1,0 +1,9 @@
+{
+  "name": "rabee-qalbi",
+  "version": "1.0.0",
+  "description": "ربيع قلبي — منصة تعاهد ورد القرآن الكريم",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node test/run.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "better-sqlite3": "^13.2.0", "express": "^5.3.0" }
+}
